@@ -1,0 +1,32 @@
+body {
+    font-family: Arial;
+    margin: 30px;
+    background-color: #f2f2f2;
+}
+
+h1 {
+    color: darkblue;
+}
+
+nav {
+    background-color: lightblue;
+    padding: 15px;
+}
+
+nav a {
+    margin-right: 20px;
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover {
+    color: red;
+}
+
+h2 {
+    color: darkgreen;
+}
+
+p, li {
+    font-size: 18px;
+}
